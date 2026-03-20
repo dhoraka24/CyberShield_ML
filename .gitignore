@@ -1,0 +1,27 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+__pycache__/
+*.pyc
+*.pyo
+
+# Models and Large datasets
+*.pkl
+*.csv
+*.pdf
+
+# IDEs
+.vscode/
+.idea/
+
+# Other
+vsix/
+node_modules/
+build/
+dist/
+*.log

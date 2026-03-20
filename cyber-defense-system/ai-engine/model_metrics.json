@@ -1,0 +1,89 @@
+[
+    {
+        "id": "rf",
+        "name": "Random Forest",
+        "desc": "Ensemble Learning / High Accuracy",
+        "color": "emerald",
+        "iconName": "Network",
+        "accuracy": 97.0,
+        "report": {
+            "precision": {
+                "normal": 0.99,
+                "anomaly": 0.88
+            },
+            "recall": {
+                "normal": 0.97,
+                "anomaly": 0.96
+            },
+            "f1": {
+                "normal": 0.98,
+                "anomaly": 0.92
+            }
+        },
+        "confusionMatrix": {
+            "tn": 240,
+            "fp": 7,
+            "fn": 2,
+            "tp": 51
+        },
+        "isBest": true
+    },
+    {
+        "id": "svm",
+        "name": "Support Vector Machine",
+        "desc": "Linear Hyperplane Separation",
+        "color": "blue",
+        "iconName": "Target",
+        "accuracy": 84.7,
+        "report": {
+            "precision": {
+                "normal": 0.9,
+                "anomaly": 0.57
+            },
+            "recall": {
+                "normal": 0.92,
+                "anomaly": 0.51
+            },
+            "f1": {
+                "normal": 0.91,
+                "anomaly": 0.54
+            }
+        },
+        "confusionMatrix": {
+            "tn": 227,
+            "fp": 20,
+            "fn": 26,
+            "tp": 27
+        },
+        "isBest": false
+    },
+    {
+        "id": "if",
+        "name": "Isolation Forest",
+        "desc": "Unsupervised Anomaly Isolation",
+        "color": "purple",
+        "iconName": "Cpu",
+        "accuracy": 80.6,
+        "report": {
+            "precision": {
+                "normal": 0.92,
+                "anomaly": 0.51
+            },
+            "recall": {
+                "normal": 0.83,
+                "anomaly": 0.73
+            },
+            "f1": {
+                "normal": 0.87,
+                "anomaly": 0.6
+            }
+        },
+        "confusionMatrix": {
+            "tn": 991,
+            "fp": 209,
+            "fn": 82,
+            "tp": 218
+        },
+        "isBest": false
+    }
+]
